@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-panel: var(--panel);
+  --color-panel-border: var(--panel-border);
+  --color-accent-cyan: var(--accent-cyan);
+  --color-accent-cyan-hover: var(--accent-cyan-hover);
+  --color-accent-cyan-text: var(--accent-cyan-text);
+  --color-alert-red: var(--alert-red);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+:root {
+  /* Deep Navy / Dark Blue Background */
+  --background: #0b1120;
+  --foreground: #f8fafc;
+  
+  /* Panels / Cards */
+  --panel: #1e293b; /* slate-800 */
+  --panel-border: #334155; /* slate-700 */
+
+  /* Accents */
+  --accent-cyan: #06b6d4; /* cyan-500 */
+  --accent-cyan-hover: #0891b2; /* cyan-600 */
+  --accent-cyan-text: #22d3ee; /* cyan-400 */
+
+  /* Alerts */
+  --alert-red: #ef4444; /* red-500 */
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans), Arial, Helvetica, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
